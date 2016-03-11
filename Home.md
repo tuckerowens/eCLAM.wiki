@@ -1,2 +1,2 @@
-# # eCLAM
-# electro-Chemical Laboratory Analysis Module
+# eCLAM
+### electro-Chemical Laboratory Analysis Module
